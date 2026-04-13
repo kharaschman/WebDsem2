@@ -1,0 +1,27 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: rgba(255, 255, 0);
+    text-align: center ;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: grey;
+    color: white;
+    border: solid;
+}
+
+button:hover{
+    background-color: black;
+}
+
+.output {
+    margin-top:20px;
+    font-size: 20px;
+    font-weight:bold;
+}
